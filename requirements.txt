@@ -1,0 +1,31 @@
+# Web scraping and HTTP requests
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+selenium>=4.15.0
+lxml>=4.9.0
+
+# API clients
+ebay-api>=0.1.0
+
+# Data processing
+pandas>=2.1.0
+numpy>=1.24.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# CLI interface
+click>=8.1.0
+rich>=13.7.0
+
+# Database
+sqlalchemy>=2.0.0
+
+# Rate limiting
+ratelimit>=2.2.1
+
+# Price tracking
+price-parser>=0.3.4
+
+# Web interface (optional)
+flask>=3.0.0
